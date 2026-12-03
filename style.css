@@ -103,8 +103,10 @@ section{padding:72px 0}
 
 /* Areas */
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 22px}
-.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:600}
-.chips span.hq{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chips span,.chips a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:600}
+.chips a{color:inherit;text-decoration:none}
+.chips a:hover{border-color:var(--ink)}
+.chips span.hq,.chips a.hq{background:var(--ink);color:#fff;border-color:var(--ink)}
 
 /* Booking */
 .book{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
